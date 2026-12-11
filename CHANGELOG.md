@@ -1,3 +1,10 @@
+## [2.2.1](https://github.com/unisone/claude-learner/compare/v2.2.0...v2.2.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **release:** stop the npm publish step that fails every release ([#63](https://github.com/unisone/claude-learner/issues/63)) ([20e6a38](https://github.com/unisone/claude-learner/commit/20e6a385722e142c71f045efb56b3a5efca1f364))
+
 # Changelog
 
 All notable changes to this project will be documented in this file.
